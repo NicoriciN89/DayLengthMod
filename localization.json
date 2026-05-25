@@ -1,0 +1,77 @@
+{
+  "English": {
+    "DL.SECTION": "Day Length",
+    "DL.MULTIPLIER": "Day Length Multiplier",
+    "DL.DESC_MULTIPLIER": "Scales the in-game day length beyond the vanilla Custom mode cap.\n\n  4x  = vanilla maximum (Custom mode default)\n  6x  = noticeably longer days\n  8x  = very long days\n  10x = near-endless daylight\n\nApplies in all experience modes."
+  },
+  "Russian": {
+    "DL.SECTION": "Длительность дня",
+    "DL.MULTIPLIER": "Множитель длины дня",
+    "DL.DESC_MULTIPLIER": "Масштабирует длительность игрового дня сверх ванильного лимита Особого режима.\n\n  4x  = ванильный максимум (лимит Особого режима)\n  6x  = заметно длиннее дни\n  8x  = очень длинные дни\n  10x = почти бесконечный световой день\n\nРаботает во всех режимах опыта."
+  },
+  "French": {
+    "DL.SECTION": "Durée du Jour",
+    "DL.MULTIPLIER": "Multiplicateur de durée du jour",
+    "DL.DESC_MULTIPLIER": "Allonge la durée du jour au-delà du plafond vanilla du mode Personnalisé.\n\n  4x  = maximum vanilla (plafond mode Personnalisé)\n  6x  = journées notablement plus longues\n  8x  = très longues journées\n  10x = lumière du jour quasi-permanente\n\nFonctionne dans tous les modes."
+  },
+  "German": {
+    "DL.SECTION": "Tageslänge",
+    "DL.MULTIPLIER": "Tageslängen-Multiplikator",
+    "DL.DESC_MULTIPLIER": "Verlängert den Spieltag über das Vanilla-Limit des Angepassten Modus hinaus.\n\n  4x  = Vanilla-Maximum (Limit Angepasster Modus)\n  6x  = spürbar längere Tage\n  8x  = sehr lange Tage\n  10x = nahezu endloses Tageslicht\n\nWirkt in allen Spielmodi."
+  },
+  "Spanish": {
+    "DL.SECTION": "Duración del Día",
+    "DL.MULTIPLIER": "Multiplicador de duración del día",
+    "DL.DESC_MULTIPLIER": "Escala la duración del día más allá del límite vanilla del modo Personalizado.\n\n  4x  = máximo vanilla (límite modo Personalizado)\n  6x  = días notablemente más largos\n  8x  = días muy largos\n  10x = luz del día casi interminable\n\nFunciona en todos los modos."
+  },
+  "Brazilian": {
+    "DL.SECTION": "Duração do Dia",
+    "DL.MULTIPLIER": "Multiplicador de duração do dia",
+    "DL.DESC_MULTIPLIER": "Estende a duração do dia além do limite vanilla do modo Personalizado.\n\n  4x  = máximo vanilla (limite modo Personalizado)\n  6x  = dias visivelmente mais longos\n  8x  = dias muito longos\n  10x = luz do dia quase interminável\n\nFunciona em todos os modos."
+  },
+  "Polish": {
+    "DL.SECTION": "Długość Dnia",
+    "DL.MULTIPLIER": "Mnożnik długości dnia",
+    "DL.DESC_MULTIPLIER": "Skaluje długość dnia poza limit trybu Niestandardowego.\n\n  4x  = maksimum vanilla (limit trybu Niestandardowego)\n  6x  = wyraźnie dłuższe dni\n  8x  = bardzo długie dni\n  10x = niemal niekończące się światło dzienne\n\nDziała we wszystkich trybach."
+  },
+  "Czech": {
+    "DL.SECTION": "Délka Dne",
+    "DL.MULTIPLIER": "Násobič délky dne",
+    "DL.DESC_MULTIPLIER": "Prodlužuje herní den nad limit Vlastního režimu.\n\n  4x  = vanilla maximum (limit Vlastního režimu)\n  6x  = výrazně delší dny\n  8x  = velmi dlouhé dny\n  10x = téměř nekonečné denní světlo\n\nFunguje ve všech herních režimech."
+  },
+  "Turkish": {
+    "DL.SECTION": "Gün Uzunluğu",
+    "DL.MULTIPLIER": "Gün uzunluğu çarpanı",
+    "DL.DESC_MULTIPLIER": "Oyun içi gün uzunluğunu Özel mod sınırının ötesine taşır.\n\n  4x  = vanilla maksimumu (Özel mod sınırı)\n  6x  = belirgin şekilde uzun günler\n  8x  = çok uzun günler\n  10x = neredeyse bitmez gün ışığı\n\nTüm deneyim modlarında çalışır."
+  },
+  "Italian": {
+    "DL.SECTION": "Durata del Giorno",
+    "DL.MULTIPLIER": "Moltiplicatore durata del giorno",
+    "DL.DESC_MULTIPLIER": "Allunga la durata del giorno oltre il limite vanilla della modalità Personalizzata.\n\n  4x  = massimo vanilla (limite modalità Personalizzata)\n  6x  = giorni notevolmente più lunghi\n  8x  = giorni molto lunghi\n  10x = luce diurna quasi senza fine\n\nFunziona in tutte le modalità."
+  },
+  "Dutch": {
+    "DL.SECTION": "Daglengte",
+    "DL.MULTIPLIER": "Daglengte-vermenigvuldiger",
+    "DL.DESC_MULTIPLIER": "Schaalt de daglengte voorbij het vanilla-limiet van de Aangepaste modus.\n\n  4x  = vanilla maximum (limiet Aangepaste modus)\n  6x  = merkbaar langere dagen\n  8x  = zeer lange dagen\n  10x = bijna eindeloos daglicht\n\nWerkt in alle modi."
+  },
+  "Japanese": {
+    "DL.SECTION": "昼の長さ",
+    "DL.MULTIPLIER": "昼の長さ倍率",
+    "DL.DESC_MULTIPLIER": "ゲーム内の昼の長さをカスタムモードの上限を超えて調整します。\n\n  4x  = バニラ最大値（カスタムモードの上限）\n  6x  = 明らかに長い昼\n  8x  = 非常に長い昼\n  10x = ほぼ終わらない昼間\n\n全ての体験モードで有効。"
+  },
+  "Korean": {
+    "DL.SECTION": "낮 길이",
+    "DL.MULTIPLIER": "낮 길이 배율",
+    "DL.DESC_MULTIPLIER": "게임 내 낮 길이를 커스텀 모드 상한선 너머로 조정합니다.\n\n  4x  = 바닐라 최대값 (커스텀 모드 상한선)\n  6x  = 눈에 띄게 긴 낮\n  8x  = 매우 긴 낮\n  10x = 거의 끝나지 않는 낮\n\n모든 경험 모드에서 작동합니다."
+  },
+  "ChineseSimplified": {
+    "DL.SECTION": "白天长度",
+    "DL.MULTIPLIER": "白天长度倍率",
+    "DL.DESC_MULTIPLIER": "将游戏内白天长度延伸至自定义模式上限以外。\n\n  4x  = 原版最大值（自定义模式上限）\n  6x  = 明显更长的白天\n  8x  = 非常长的白天\n  10x = 几乎无尽的白昼\n\n适用于所有游戏模式。"
+  },
+  "ChineseTraditional": {
+    "DL.SECTION": "白天長度",
+    "DL.MULTIPLIER": "白天長度倍率",
+    "DL.DESC_MULTIPLIER": "將遊戲內白天長度延伸至自定義模式上限以外。\n\n  4x  = 原版最大值（自定義模式上限）\n  6x  = 明顯更長的白天\n  8x  = 非常長的白天\n  10x = 幾乎無盡的白晝\n\n適用於所有遊戲模式。"
+  }
+}
