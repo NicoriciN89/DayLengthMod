@@ -78,10 +78,10 @@ namespace DayLengthMod
                 ["DL.SECTION"]       = "Day Length",
                 ["DL.MULTIPLIER"]    = "Day Length Multiplier",
                 ["DL.DESC_MULTIPLIER"] =
-                    "Scales the in-game day length.\n\n" +
+                    "Scales the in-game day length beyond the vanilla Custom mode cap.\n\n" +
                     "4x = vanilla maximum (Custom mode cap)\n" +
                     "10x = near-endless daylight\n\n" +
-                    "Applies in all experience modes.",
+                    "Only applies in Custom experience mode.",
             }
         };
     }
@@ -99,9 +99,12 @@ namespace DayLengthMod
     [HarmonyPatch]
     internal static class Patch_DescriptionText
     {
-        static System.Reflection.MethodBase TargetMethod() =>
-            AccessTools.PropertyGetter(
-                AccessTools.TypeByName("ModSettings.DescriptionHolder"), "Text");
+        static System.Reflection.MethodBase TargetMethod()
+        {
+            var type = AccessTools.TypeByName("ModSettings.DescriptionHolder");
+            if (type == null) return null;
+            return AccessTools.PropertyGetter(type, "Text");
+        }
 
         static void Postfix(ref string __result)
         {

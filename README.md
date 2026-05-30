@@ -31,7 +31,7 @@ Open **Options → Mods → Day Length** in-game.
 |---|---|---|
 | Day Length Multiplier | 4.0× – 10.0× | 4.0× |
 
-The multiplier is applied via `TimeOfDay.GetDayLengthScale()` and affects all experience modes.
+The multiplier is applied via `TimeOfDay.GetDayLengthScale()` and only takes effect in **Custom** experience mode.
 
 ## Building from source
 
